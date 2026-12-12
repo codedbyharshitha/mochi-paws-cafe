@@ -2,7 +2,7 @@
 
 A pastel, bubble-style website for a pet-friendly café with cute coffees, a tiny book nook, and cats & pups to play with or adopt.
 
-**Live website:** 
+**Live website:** https://mochi-paws-cafe.vercel.app/
 
 ## 1. The Idea
 
