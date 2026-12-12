@@ -2,7 +2,7 @@
 
 A pastel, bubble-style website for a pet-friendly café with cute coffees, a tiny book nook, and cats & pups to play with or adopt.
 
-**Live website:** `PASTE-YOUR-GITHUB-PAGES-OR-VERCEL-LINK-HERE`
+**Live website:** 
 
 ## 1. The Idea
 
@@ -61,7 +61,7 @@ All text content (drinks, offers, books, pets) lives in the arrays at the top of
 1. Create a new repository on GitHub and upload all the files (keep `index.html` in the root).
 2. Go to **Settings → Pages**.
 3. Under **Build and deployment**, set **Source** to *Deploy from a branch*, choose **main** and **/(root)**, then click **Save**.
-4. After a minute, your site is live at `https://<your-username>.github.io/<repo-name>/`.
+4. After a minute, your site is live at `https://<codedbyharshitha>.github.io/<mochi-paws-cafe>/`.
 
 ### Deploy on Vercel (alternative)
 1. Sign in at vercel.com with GitHub and click **Add New → Project**.
